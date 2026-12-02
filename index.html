@@ -206,6 +206,41 @@
   .modal th, .modal td { text-align: start; padding: var(--space-2) var(--space-2) var(--space-2) 0; border-block-end: 1px solid var(--line); }
   .modal .x { min-block-size: 44px; padding-inline: var(--space-5); background: var(--ink); color: var(--bg); border: 0; border-radius: var(--r); font: 600 var(--step--1)/1 var(--font-b); }
 }
+
+/* ===== Celular (a maioria chega pelo anúncio, no celular) ===== */
+@media (max-width: 860px) {
+  .grid > [style*="grid-column"] { grid-column: 1 / -1 !important; }
+}
+@media (max-width: 640px) {
+  :root { --step-3: clamp(2.1rem, 1.5rem + 3.2vw, 2.6rem); --step-4: clamp(2.5rem, 1.6rem + 5vw, 3rem); }
+  .over { font-size: .8125rem; letter-spacing: .14em; }
+  .seal { font-size: .8125rem; margin-block-end: var(--space-5); }
+  .hero .buy, .hero a.buy, .hero button.buy { inline-size: 100%; justify-content: center; min-block-size: 54px; }
+  .sym table { display: block; }
+  .sym thead { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  .sym tbody, .sym tr { display: block; }
+  .sym tr { display: grid; grid-template-columns: 1fr auto; gap: var(--space-1) var(--space-4); padding-block: var(--space-4); border-block-end: 1px solid var(--line); }
+  .sym tr:first-child { border-block-start: 2px solid var(--ink); }
+  .sym th, .sym td { display: block; padding: 0; border: 0; }
+  .sym tbody th { font-size: 1.125rem; }
+  .sym td:nth-of-type(1) { grid-column: 1 / -1; grid-row: 2; font-size: .9375rem; color: var(--ink-2); }
+  .sym td:last-child { grid-column: 2; grid-row: 1; font-size: .875rem; }
+  .calc__box { padding: var(--space-4); gap: var(--space-5); }
+  .calc input[type="range"] { block-size: 44px; }
+  .mods__sum { gap: var(--space-1) var(--space-4); margin-block-end: var(--space-5); font-size: .9375rem; }
+  .who__name { font-size: 3rem; }
+  .scale { padding: var(--space-5) var(--space-4); }
+  .guar { grid-template-columns: 72px 1fr; gap: var(--space-4); }
+  .guar svg { inline-size: 72px; }
+  .faq summary { font-size: 1.2rem; }
+  .dock { padding-block-end: calc(var(--space-3) + env(safe-area-inset-bottom)); }
+  .dock small { font-size: .8125rem; }
+  .dock .buy { min-block-size: 52px; }
+  .foot { font-size: .875rem; padding-block-end: calc(var(--space-10) + env(safe-area-inset-bottom)); }
+  .foot a { display: inline-flex; align-items: center; min-block-size: 44px; }
+  .modal :is(input, select, textarea) { font-size: 16px; }
+  body::before { display: none; }
+}
 </style>
 </head>
 <body>
